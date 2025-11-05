@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>077张雅露</title>
+    <style>
+        * {
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi {
+            width: 300px;
+            height: 600px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .yijiliebiao>li {
+            float: left;
+            background-color: #f5afaf;
+            width: 100px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 3px;
+            border-radius: 5px;
+        }
+        .yijiliebiao {
+            width: 150px;
+            height: 300px;
+        }
+        .ejhz1 {
+            width: 120px;
+            height: 134px;
+            background-color: #e8b6eb;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            display: none;
+        }
+        .ejhz2 {
+            width: 120px;
+            height: 134px;
+            background-color: #c8d9f4;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            display: none;
+        }
+        .ejhz3 {
+            width: 120px;
+            height: 134px;
+            background-color: #e7f3b3;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 808px;
+            display: none;
+        }
+        .erjiliebiao1 {
+            position: absolute;
+        }
+        .erjiliebiao2 {
+            position: relative;
+            top: 120px;
+        }
+        .ejbq1,.ejbq2,.ejbq3 {
+            padding: 0;
+        }
+        .ejbq1>li,.ejbq2>li,.ejbq3>li {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 14px;
+        }
+        .yijiliebiao>li:hover>.ejhz1 {
+            display: block;
+        }
+        .yijiliebiao>li:hover>.ejhz2 {
+            display: block;
+        }
+        .yijiliebiao>li:hover>.ejhz3 {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+        <li class="erjiliebiao1">
+            <a href="">浏览</a >
+            <div class="ejhz1">
+                 <ul class="ejbq1">
+                <li><a href="">网页搜索</a ></li>
+                <li><a href="">书签收藏</a ></li>
+                <li><a href="">隐私模式</a ></li>
+                 </ul>
+                </div>
+            </li>
+        <li class="erjiliebiao2">
+            <a href="">内容</a >
+            <div class="ejhz2">
+                <ul class="ejbq2">
+                 <li><a href="">历史记录</a ></li>
+                 <li><a href="">下载管理</a ></li>
+                 <li><a href="">收藏夹</a ></li>
+                </ul>
+                </div>
+            </li>
+        <li class="erjiliebiao3">
+            <a href="">设置</a >
+            <div class="ejhz3">
+                <ul class="ejbq3">
+                <li><a href="">外观设置</a ></li>
+                <li><a href="">安全中心</a ></li>
+                <li><a href="">同步管理</a ></li>
+                </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
